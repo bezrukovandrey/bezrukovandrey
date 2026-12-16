@@ -29,6 +29,7 @@ I was particularly interested in the relationship between model performance and 
 ### Selected projects
 
 - 🔬 [Sustainable AI Experiments](https://github.com/bezrukovandrey/sustainable-ai-experiments) — resource-aware ML experiments and evaluation pipelines.
+- 👤 [People Segmentation with CNN](https://github.com/bezrukovandrey/segmentation_cnn) — comparison of PyTorch architectures such as U-Net, HourGlass.
 - 🥗 [Wisenourish](https://github.com/bezrukovandrey/nutrition-web) — personalized nutrition web application for adaptive meal planning.
 - 🌍 [Break the Glass Ceiling](https://github.com/bezrukovandrey/break-the-glass-ceiling) — multilingual platform for a social-impact project.
 - 🧠 [AI Coursework](https://github.com/bezrukovandrey/ai-coursework) — AI, machine learning, and data science coursework and experiments.
