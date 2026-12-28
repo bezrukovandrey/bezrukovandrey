@@ -39,6 +39,7 @@ I was particularly interested in the relationship between model performance and 
 - 🧠 [OS Memory Allocator](https://github.com/bezrukovandrey/os-memory-allocator) — systems programming project focused on memory allocation strategies.
 - 🐤 [Duck Crossing](https://github.com/bezrukovandrey/duck-crossing) — playful designer portfolio website.
 - 🖥️ [Visual Computing](https://github.com/bezrukovandrey/visual-computing) — graphics and visual computing explorations.
+- 🦎 [Java Compiler Project](https://github.com/bezrukovandrey) — Java compiler for MinCaml, turning code into ARM with extensive testing.
 
 ### Currently looking for
 
